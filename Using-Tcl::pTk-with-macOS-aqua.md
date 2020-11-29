@@ -12,15 +12,16 @@ Proper handling of these differences generally means paying attention to the val
 
 One major example is in handling mouse button presses. The numbering of mouse buttons and scrolling, for right-handed usage:
 
-windowingsystem | x11 | win32 | aqua
-Left mouse button | 1 | 1 | 1
-Middle mouse button** | 2 | 2 | 3
-Right mouse button | 3 | 3 | 2
-Scroll up | 4 | Mousewheel | Mousewheel
-Scroll down | 5 | Mousewheel | Mousewheel
-Scroll left | 6 | Mousewheel* | Mousewheel
-Scroll right | 7 | Mousewheel* | Mousewheel
-Additional mouse buttons** | 8, 9, … | 4, 5, … | 4, 5, …
+| windowingsystem | x11 | win32 | aqua |
+| --- | --- | --- | --- |
+| Left mouse button | 1 | 1 | 1 |
+| Middle mouse button** | 2 | 2 | 3 |
+| Right mouse button | 3 | 3 | 2 |
+| Scroll up | 4 | Mousewheel | Mousewheel |
+| Scroll down | 5 | Mousewheel | Mousewheel |
+| Scroll left | 6 | Mousewheel* | Mousewheel |
+| Scroll right | 7 | Mousewheel* | Mousewheel |
+| Additional mouse buttons** | 8, 9, … | 4, 5, … | 4, 5, … |
 
 Hotkey/accelerator bindings are a similar issue (Ctrl on win/…
 
