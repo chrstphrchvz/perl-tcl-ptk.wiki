@@ -31,5 +31,6 @@ Any binding to the middle or right mouse buttons should be done using `if ($widg
 
 Since many modern mouse hardware, e.g. touchpads on laptops, does not provide a middle mouse button, it should be possible to perform any functionality without
 
-Using the Mac's system menubar requires using Tk 8-style menus. The pre-Tk 8 approach of using packed menubuttons results in pop-up buttons being used, which looks very odd on macOS.
-[insert screenshot]
+Using the Mac's system menubar requires using Tk 8-style menus. The pre-Tk 8 approach of using packed menubuttons results in pop-up buttons being used, which looks very odd on macOS:
+
+![Screenshot of Menubutton menu on Aqua](menubuttonmenu.png)
